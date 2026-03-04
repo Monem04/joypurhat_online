@@ -21,7 +21,7 @@ class HomeScreen extends StatelessWidget {
         child: Column(
           children: [
             AppTopBar(
-              title: "Joypurhat",
+              title: "জয়পুরহাট",
               onMenu: () => Scaffold.maybeOf(context)?.openDrawer(),
               onBell: () {},
             ),
@@ -56,8 +56,8 @@ class HomeScreen extends StatelessWidget {
                 itemCount: topServices.length,
                 gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                   crossAxisCount: 3,
-                  mainAxisSpacing: 12,
-                  crossAxisSpacing: 12,
+                  mainAxisSpacing: 10,
+                  crossAxisSpacing: 10,
                   childAspectRatio: 0.92,
                 ),
                 itemBuilder: (context, i) {

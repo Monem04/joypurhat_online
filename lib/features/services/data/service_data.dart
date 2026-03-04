@@ -60,6 +60,8 @@ class ServiceData {
     ServiceItem(titleBn: "পাসপোর্ট & ভিসা", icon: Icons.supervisor_account_outlined, descriptionBn: "প্রবাসী তথ্য ও সহায়তা।"),
 
     ServiceItem(titleBn: "ব্যাংক/এটিএম", icon: Icons.account_balance_wallet_outlined, descriptionBn: "ব্যাংক ও এটিএম লোকেশন।"),
+    ServiceItem(titleBn: "বাবুর্চি", icon: Icons.restaurant_menu, descriptionBn: "ব্যাংক ও এটিএম লোকেশন।"),
+    ServiceItem(titleBn: "গ্রন্থাগার", icon: Icons.local_library_outlined, descriptionBn: "সরকারি কলেজ এর পাশে লোকেশন।"),
 
   ];
 }
