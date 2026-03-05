@@ -25,45 +25,48 @@ class NoticeListScreen extends StatelessWidget {
             child: ListView.builder(
               padding: const EdgeInsets.all(16),
               itemCount: notices.length,
-              itemBuilder: (context, i) {
-                final n = notices[i];
+              itemBuilder: (context, index) {
+                final n = notices[index];
                 return Padding(
                   padding: const EdgeInsets.only(bottom: 12),
-                  child: InkWell(
-                    borderRadius: BorderRadius.circular(18),
-                    onTap: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(builder: (_) => NoticeDetailsScreen(notice: n)),
-                      );
-                    },
-                    child: AppCard(
-                      child: Row(
-                        children: [
-                          CircleAvatar(
-                            backgroundColor: AppColors.primary.withOpacity(0.12),
-                            child: const Icon(Icons.campaign_outlined, color: AppColors.primaryDark),
-                          ),
-                          const SizedBox(width: 12),
-                          Expanded(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(n.title, style: const TextStyle(fontWeight: FontWeight.w800)),
-                                const SizedBox(height: 6),
-                                Text(
-                                  n.body,
-                                  maxLines: 2,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: const TextStyle(color: AppColors.muted),
-                                ),
-                                const SizedBox(height: 8),
-                                Text(n.date, style: const TextStyle(color: AppColors.muted, fontSize: 12)),
-                              ],
+                  child: Material(
+                    type: MaterialType.transparency,
+                    child: InkWell(
+                      borderRadius: BorderRadius.circular(18),
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(builder: (_) => NoticeDetailsScreen(notice: n)),
+                        );
+                      },
+                      child: AppCard(
+                        child: Row(
+                          children: [
+                            CircleAvatar(
+                              backgroundColor: AppColors.primary.withOpacity(0.12),
+                              child: const Icon(Icons.campaign_outlined, color: AppColors.primaryDark),
                             ),
-                          ),
-                          const Icon(Icons.chevron_right_rounded, color: AppColors.muted),
-                        ],
+                            const SizedBox(width: 12),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(n.title, style: const TextStyle(fontWeight: FontWeight.w800)),
+                                  const SizedBox(height: 6),
+                                  Text(
+                                    n.body,
+                                    maxLines: 2,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(color: AppColors.muted),
+                                  ),
+                                  const SizedBox(height: 8),
+                                  Text(n.date, style: const TextStyle(color: AppColors.muted, fontSize: 12)),
+                                ],
+                              ),
+                            ),
+                            const Icon(Icons.chevron_right_rounded, color: AppColors.muted),
+                          ],
+                        ),
                       ),
                     ),
                   ),

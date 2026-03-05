@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:marquee/marquee.dart';
 import '../theme/app_colors.dart';
 
 class NoticeBar extends StatelessWidget {
@@ -43,11 +44,18 @@ class NoticeBar extends StatelessWidget {
             ),
             const SizedBox(width: 10),
             Expanded(
-              child: Text(
-                text,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: AppColors.muted),
+              child: SizedBox(
+                height: 24, // Set a height that fits your font size
+                child: Marquee(
+                  text: text,
+                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: AppColors.muted),
+                  blankSpace: 50.0,    // Gap before the text repeats
+                  velocity: 30.0,      // Speed of scrolling
+                  pauseAfterRound: const Duration(seconds: 2), // Wait before starting again
+                  startPadding: 10.0,
+                  accelerationDuration: const Duration(seconds: 1),
+                  accelerationCurve: Curves.linear,
+                ),
               ),
             ),
             const Icon(Icons.chevron_right_rounded, color: AppColors.muted),

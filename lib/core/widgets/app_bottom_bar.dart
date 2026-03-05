@@ -37,7 +37,7 @@ class AppBottomBar extends StatelessWidget {
     return InkWell(
       onTap: () => onTap(i),
       child: SizedBox(
-        width: 72,
+        // width: 72,
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [

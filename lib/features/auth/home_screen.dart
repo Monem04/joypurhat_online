@@ -14,6 +14,8 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final topServices = ServiceData.homeServices;
+    final double screenHeight = MediaQuery.sizeOf(context).height;
+    final double screenWidth = MediaQuery.sizeOf(context).width;
 
     return SafeArea(
       child: SingleChildScrollView(
@@ -32,6 +34,8 @@ class HomeScreen extends StatelessWidget {
               child: _Banner(
                 titleBn: "হাতের মুঠোয়\nএখন পুরো Joypurhat!",
                 subtitleBn: "Joypurhat - ডিজিটাল সেবা এখন আপনার মোবাইলে",
+                screenHeight: screenHeight,
+                screenWidth: screenWidth,
               ),
             ),
 
@@ -58,7 +62,7 @@ class HomeScreen extends StatelessWidget {
                   crossAxisCount: 3,
                   mainAxisSpacing: 10,
                   crossAxisSpacing: 10,
-                  childAspectRatio: 0.92,
+                  childAspectRatio: 0.70,
                 ),
                 itemBuilder: (context, i) {
                   final s = topServices[i];
@@ -91,13 +95,21 @@ class HomeScreen extends StatelessWidget {
 class _Banner extends StatelessWidget {
   final String titleBn;
   final String subtitleBn;
+  final double screenHeight;
+  final double screenWidth;
 
-  const _Banner({required this.titleBn, required this.subtitleBn});
+
+  const _Banner({
+    required this.titleBn,
+    required this.subtitleBn,
+    required this.screenHeight,
+    required this.screenWidth,
+  });
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 190,
+      height: screenHeight * 0.28,
       padding: const EdgeInsets.all(18),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(20),
