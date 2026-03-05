@@ -3,17 +3,17 @@
 <plist version="1.0">
 <dict>
 	<key>API_KEY</key>
-	<string>AIzaSyDurob7CrbHPcHZ8J5sJ5fHstsY_uo1rAs</string>
+	<string>AIzaSyASCh_NK8ZugiKq_H_EjZdiOjh9-iNLwjQ</string>
 	<key>GCM_SENDER_ID</key>
-	<string>776321184336</string>
+	<string>153084299654</string>
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
 	<string>com.example.joypurOnline</string>
 	<key>PROJECT_ID</key>
-	<string>batch-13-ad3d5</string>
+	<string>fir-project-c537f</string>
 	<key>STORAGE_BUCKET</key>
-	<string>batch-13-ad3d5.firebasestorage.app</string>
+	<string>fir-project-c537f.firebasestorage.app</string>
 	<key>IS_ADS_ENABLED</key>
 	<false></false>
 	<key>IS_ANALYTICS_ENABLED</key>
@@ -25,6 +25,6 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:776321184336:ios:5c3a026f39845c2c9dd755</string>
+	<string>1:153084299654:ios:f34a3f1516d1c883f5c407</string>
 </dict>
 </plist>

@@ -41,48 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAGBCgSMRwjXNFdjY9sxootfjpEZEtcKQs',
-    appId: '1:776321184336:web:634de73ca5f22bfc9dd755',
-    messagingSenderId: '776321184336',
-    projectId: 'batch-13-ad3d5',
-    authDomain: 'batch-13-ad3d5.firebaseapp.com',
-    storageBucket: 'batch-13-ad3d5.firebasestorage.app',
-    measurementId: 'G-CEN4KBKWJH',
+    apiKey: 'AIzaSyBfJakMT6UEQWs5S4bhtPO0_ALLF48xg2I',
+    appId: '1:153084299654:web:3c2a73593f86cbf6f5c407',
+    messagingSenderId: '153084299654',
+    projectId: 'fir-project-c537f',
+    authDomain: 'fir-project-c537f.firebaseapp.com',
+    storageBucket: 'fir-project-c537f.firebasestorage.app',
+    measurementId: 'G-B94K8Z6YDP',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyA5v4ocB3BTxQfoAtNdWu-Y4pH1-jwb3hM',
-    appId: '1:776321184336:android:99b40a04ab29be1e9dd755',
-    messagingSenderId: '776321184336',
-    projectId: 'batch-13-ad3d5',
-    storageBucket: 'batch-13-ad3d5.firebasestorage.app',
+    apiKey: 'AIzaSyCQnlDLYwKS3Od8IYd7S1tOL75HazUHnak',
+    appId: '1:153084299654:android:e22b01f3616ffc46f5c407',
+    messagingSenderId: '153084299654',
+    projectId: 'fir-project-c537f',
+    storageBucket: 'fir-project-c537f.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDurob7CrbHPcHZ8J5sJ5fHstsY_uo1rAs',
-    appId: '1:776321184336:ios:5c3a026f39845c2c9dd755',
-    messagingSenderId: '776321184336',
-    projectId: 'batch-13-ad3d5',
-    storageBucket: 'batch-13-ad3d5.firebasestorage.app',
+    apiKey: 'AIzaSyASCh_NK8ZugiKq_H_EjZdiOjh9-iNLwjQ',
+    appId: '1:153084299654:ios:f34a3f1516d1c883f5c407',
+    messagingSenderId: '153084299654',
+    projectId: 'fir-project-c537f',
+    storageBucket: 'fir-project-c537f.firebasestorage.app',
     iosBundleId: 'com.example.joypurOnline',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDurob7CrbHPcHZ8J5sJ5fHstsY_uo1rAs',
-    appId: '1:776321184336:ios:5c3a026f39845c2c9dd755',
-    messagingSenderId: '776321184336',
-    projectId: 'batch-13-ad3d5',
-    storageBucket: 'batch-13-ad3d5.firebasestorage.app',
+    apiKey: 'AIzaSyASCh_NK8ZugiKq_H_EjZdiOjh9-iNLwjQ',
+    appId: '1:153084299654:ios:f34a3f1516d1c883f5c407',
+    messagingSenderId: '153084299654',
+    projectId: 'fir-project-c537f',
+    storageBucket: 'fir-project-c537f.firebasestorage.app',
     iosBundleId: 'com.example.joypurOnline',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAJ-3D3hR0iGMeLrifwLwwF5BbBOznvkkU',
-    appId: '1:776321184336:web:cca3f456175b35e59dd755',
-    messagingSenderId: '776321184336',
-    projectId: 'batch-13-ad3d5',
-    authDomain: 'batch-13-ad3d5.firebaseapp.com',
-    storageBucket: 'batch-13-ad3d5.firebasestorage.app',
-    measurementId: 'G-CNT9M0T07X',
+    apiKey: 'AIzaSyBnDkiFTHmScLs1s4G5o94aiQ6JEqe2WZM',
+    appId: '1:153084299654:web:9e931789a133bfc3f5c407',
+    messagingSenderId: '153084299654',
+    projectId: 'fir-project-c537f',
+    authDomain: 'fir-project-c537f.firebaseapp.com',
+    storageBucket: 'fir-project-c537f.firebasestorage.app',
+    measurementId: 'G-XP190PR3QB',
   );
+
 }
