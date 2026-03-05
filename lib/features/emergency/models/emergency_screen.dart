@@ -23,6 +23,14 @@ class EmergencyScreen extends StatelessWidget {
       EmergencyItem(title: "নারী ও শিশু হেল্পলাইন", number: "109", icon: Icons.woman_outlined),
       EmergencyItem(title: "সরকারি কল সেন্টার", number: "333", icon: Icons.support_agent_outlined),
       EmergencyItem(title: "স্বাস্থ্য বাতায়ন", number: "16263", icon: Icons.local_hospital_outlined),
+      EmergencyItem(title: "পুলিশ", number: "999", icon: Icons.local_police),
+      EmergencyItem(title: "শিশু সহায়তা", number: "1098", icon: Icons.child_care),
+      EmergencyItem(title: "করোনা হেল্পলাইন", number: "16263", icon: Icons.health_and_safety),
+      EmergencyItem(title: "বিদ্যুৎ অভিযোগ", number: "16216", icon: Icons.electric_bolt),
+      EmergencyItem(title: "দুর্নীতি দমন কমিশন", number: "106", icon: Icons.gavel),
+      EmergencyItem(title: "আইনি সহায়তা", number: "16430", icon: Icons.balance),
+      EmergencyItem(title: "ব্র্যাক হেল্পলাইন", number: "16445", icon: Icons.volunteer_activism),
+      EmergencyItem(title: "দুর্যোগ হটলাইন", number: "1090", icon: Icons.warning),
     ];
 
     return Scaffold(

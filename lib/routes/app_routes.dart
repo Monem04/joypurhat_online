@@ -26,7 +26,6 @@ class AppRoutes {
   };
 }
 
-/// Root with bottom navigation
 class AppRoot extends StatefulWidget {
   const AppRoot({super.key});
 
